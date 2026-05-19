@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1779146821218,
+    "usuario": {
+      "nombre": "tatiana",
+      "email": "tatuusosaa06@gmail.com"
+    },
+    "productos": [
+      {
+        "titulo": "Alfajores Arcor",
+        "descripcion": "Clásicos triples",
+        "precio": 2900,
+        "imagen": "../assets/img/alfArcor.jpg",
+        "cantidad": 2
+      },
+      {
+        "titulo": "Gomitas Mogul 80g",
+        "descripcion": "Sabores surtidos - Arcor",
+        "precio": 1800,
+        "imagen": "../assets/img/gomitas.jpg",
+        "cantidad": 1
+      }
+    ],
+    "total": 7600,
+    "fecha": "18/5/2026, 08:27:01"
+  },
+  {
+    "id": 1779146843487,
+    "usuario": {
+      "nombre": "tatiana",
+      "email": "tatuusosaa06@gmail.com"
+    },
+    "productos": [
+      {
+        "titulo": "Alfajores Arcor",
+        "descripcion": "Clásicos triples",
+        "precio": 2900,
+        "imagen": "../assets/img/alfArcor.jpg",
+        "cantidad": 1
+      },
+      {
+        "titulo": "Gomitas Mogul 80g",
+        "descripcion": "Sabores surtidos - Arcor",
+        "precio": 1800,
+        "imagen": "../assets/img/gomitas.jpg",
+        "cantidad": 1
+      }
+    ],
+    "total": 4700,
+    "fecha": "18/5/2026, 08:27:23"
+  }
+]

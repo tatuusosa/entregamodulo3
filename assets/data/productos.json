@@ -1,0 +1,52 @@
+{
+  "bebidas": [
+    {
+      "id": 1,
+      "titulo": "Jugo Baggio 1L",
+      "descripcion": "Variedades: Durazno, Naranja, Multifruta",
+      "precio": 2200,
+      "imagen": "jugobaggio.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Alfajores Arcor",
+      "descripcion": "Clásicos triples",
+      "precio": 2900,
+      "imagen": "alfArcor.jpg"
+    }
+  ],
+
+  "golosinas": [
+    {
+      "id": 3,
+      "titulo": "Gomitas Mogul 80g",
+      "descripcion": "Sabores surtidos - Arcor",
+      "precio": 1800,
+      "imagen": "gomitas.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Alfajores Terra",
+      "descripcion": "Variedades",
+      "precio": 3500,
+      "imagen": "alfterra.jpg"
+    }
+  ],
+
+  "galletitas": [
+    {
+      "id": 5,
+      "titulo": "Turrón Arcor",
+      "descripcion": "Clásicas para el cole",
+      "precio": 1200,
+      "imagen": "turron.jpg"
+    },
+    {
+      "id": 6,
+      "titulo": "Vainillas Mauri",
+      "descripcion": "Ideales para desayunos",
+      "precio": 1000,
+      "imagen": "vainilla.jpg"
+    }
+  ]
+}

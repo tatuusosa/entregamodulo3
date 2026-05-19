@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-primario: #0939d1;
+  --color-secundario: #243362;
+  --color-acento: #c61c39;
+  --color-azul-claro: #5a7df2;
+  --color-negro: #000000;
+  --color-blanco: #ffffff;
+  --gris-fondo: #f7f8fc;
+  --gris-texto: #555;
+  --sombra: rgba(0, 0, 0, 0.1);
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--gris-fondo);
+  color: var(--gris-texto);
+  line-height: 1.6;
+}
+
+
+.main-header {
+  background: var(--color-blanco);
+  box-shadow: 0 2px 8px var(--sombra);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+}
+
+.logo img {
+  height: 45px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--color-primario);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.activo {
+  color: var(--color-azul-claro);
+  font-weight: 600;
+}
+
+
+.btn-carrito {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-carrito:hover {
+  background: var(--color-azul-claro);
+}
+
+
+.logo-animado {
+  width: 200px;
+  object-fit: contain;
+  filter: drop-shadow(0px 4px 12px rgba(0,0,0,0.25));
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: scale(0.95) translateY(15px);
+  animation: aparecerLogo 0.8s ease-out forwards;
+}
+
+@keyframes aparecerLogo {
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.inicio {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.inicio h1 {
+  font-size: 2rem;
+  color: var(--color-primario);
+  margin-bottom: 1rem;
+}
+
+.inicio p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.inicio .botones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-1, .btn-2 {
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn-1 {
+  background: var(--color-primario);
+  color: white;
+}
+
+.btn-1:hover {
+  background: var(--color-azul-claro);
+}
+
+.btn-2 {
+  background: white;
+  color: var(--color-primario);
+  border: 2px solid var(--color-primario);
+}
+
+.btn-2:hover {
+  background: var(--color-primario);
+  color: white;
+}
+
+
+.destacados-section {
+  background: linear-gradient(135deg, #2435E2 0%, #032A82 40%, #E43552 100%);
+  padding: 50px 0;
+  border-radius: 0 0 30px 30px;
+  color: white;
+  text-align: center;
+}
+
+.destacados-titulo {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.destacados-sub {
+  color: #f1f1f1;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.destacados {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.dest-card {
+  text-align: center;
+  max-width: 200px;
+}
+
+.dest-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  transition: transform 0.3s;
+}
+
+.dest-card img:hover {
+  transform: scale(1.05);
+}
+
+.dest-card p {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+
+.marcas-section {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.titulo-rojo {
+  color: var(--color-acento);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.marcas {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.marcas img {
+  width: 150px;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.15));
+}
+
+.marcas img:hover {
+  transform: scale(1.12);
+}
+
+
+
+.catalogo {
+  padding: 4rem 3rem;
+  text-align: center;
+}
+
+.buscador {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.buscador input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 300px;
+}
+
+.categorias-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.categoria-btn {
+  padding: 10px 20px;
+  background: var(--color-blanco);
+  border: 2px solid var(--color-primario);
+  color: var(--color-primario);
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.categoria-btn:hover,
+.categoria-btn.activo {
+  background: var(--color-primario);
+  color: white;
+  box-shadow: 0 4px 10px rgba(9, 57, 209, 0.25);
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.producto {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 10px var(--sombra);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(9,57,209,0.2);
+}
+
+.producto img {
+  width: 100%;
+  object-fit: contain;
+  max-height: 180px;
+  border-radius: 10px;
+}
+
+.btn-agregar {
+  background: var(--color-primario);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-agregar:hover {
+  background: var(--color-azul-claro);
+}
+
+
+.zonas-entrega-section {
+  background: var(--color-secundario);
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.zonas-entrega-mapa iframe {
+  width: 100%;
+  max-width: 500px;
+  height: 260px;
+  border-radius: 12px;
+}
+
+
+
+.footer {
+  background: var(--color-primario);
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+
+.zonas-entrega-contenido {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.zonas-entrega-lista ul {
+  list-style: none;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 2;
+  padding-left: 0;
+}
+
+.zonas-entrega-mapa iframe {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 12px;
+}
